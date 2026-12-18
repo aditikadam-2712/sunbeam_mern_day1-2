@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <style>
+        body{
+            background: linear-gradient(135deg, #6b73d6, #6f52b8);
+             height: 100vh;
+        }
+        .greetings{
+            text-align: center;
+        }
+        button{
+            width: 100%;
+            padding: 2;
+            background-color: #6683e8;
+            color: white;
+        }
+        .login-card {
+            width: 100%;
+            max-width: 450px;
+        }
+    </style>
+</head>
+<body class="d-flex justify-content-center align-items-center">
+    <div class="bg-white rounded-4 shadow p-5 login-card">
+    <div class ='greetings'>
+        <h3>Welcome Back!</h3>
+        <h6>Login to your account</h6>
+    </div>
+    <div class="mb-3">
+        <label >Email Address</label><br>
+        <input class="form-control" type="text" placeholder="Enter your email"> 
+    </div>
+    <div class="mb-4">
+        <label>Password</label><br>
+        <input class="form-control" type="password" placeholder="Enter your Password">
+    </div>
+
+        <button type="button" class="btn-subtle theme-primary">Login</button>
+
+        <div class="footer">
+        <label id="footer">Don't have an account?</label>
+      <a href="register.html" class="text-decoration-none">Register</a>
+
+    </div>
+    </div>
+</body>
+</html>

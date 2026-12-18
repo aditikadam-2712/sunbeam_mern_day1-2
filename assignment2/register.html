@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account</title>
+    <style>
+        * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+        body {
+        background: linear-gradient(135deg, #6b73d6, #6f52b8);
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 25px 15px;
+    }
+      .greetings {
+        text-align: center;
+        margin-bottom: 25px;
+    }
+        .register-card {
+        background-color: #ffffff;
+        width: 100%;
+        max-width: 450px;
+        padding: 40px 35px;
+        border-radius: 16px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    }
+    .input-group {
+        margin-bottom: 18px;
+    }
+      .input-group label {
+        display: block;
+        font-size: 14px;
+        font-weight: 600;
+        color: #374151;
+        margin-bottom: 6px;
+    }
+        .input-group input {
+        width: 100%;
+        padding: 12px 14px;
+        border: 1px solid #d1d5db;
+        border-radius: 8px;
+        font-size: 14px;
+        outline: none;
+    }
+    /* Full-width register button */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #6683e8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Bottom login link */
+.footer {
+    text-align: center;
+    margin-top: 20px;
+    color: gray;
+}
+
+.footer a {
+    color: #6683e8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+    </style>
+</head>
+<body cla="d-flex">
+
+    <div class="register-card">
+      
+        <div class="greetings">
+            <h3>Create Account</h3>
+            <p>Register to get started</p>
+        </div>
+
+      
+        <form>
+            <div class="input-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your name">
+            </div>
+
+            <div class="input-group">
+                <label>Email Address</label>
+                <input type="email" placeholder="Enter your email">
+            </div>
+
+            <div class="input-group">
+                <label>Phone Number</label>
+                <input type="tel" placeholder="Enter your phone number">
+            </div>
+
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password" placeholder="Create a password">
+            </div>
+
+            <div class="input-group">
+                <label>Confirm Password</label>
+                <input type="password" placeholder="Confirm your password">
+            </div>
+
+            <button type="submit">Register</button>
+        </form>
+
+        <!-- Footer Link -->
+        <div class="footer">
+            <p>Already have an account? <a href="login.html">Login</a></p>
+        </div>
+    </div>
+
+</body>
+</html>
