@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - Sunbeam Infotech</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Page Header Banner */
+        .course-hero {
+            background: linear-gradient(135deg, #16293a 0%, #1b369c 100%);
+            color: #ffffff;
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        /* Keeps containers transparent so style.css doesn't add unwanted boxes */
+        .course-hero .container,
+        .courses-section .container {
+            background: transparent !important;
+            box-shadow: none !important;
+            border: none !important;
+        }
+
+        .courses-section {
+            background-color: #f1f5f9;
+        }
+
+        /* Section Heading with Yellow Accent Bar */
+        .section-title-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .section-accent-bar {
+            width: 5px;
+            height: 28px;
+            background-color: #f5b915;
+            border-radius: 4px;
+            display: inline-block;
+        }
+
+        /* Three Course Category Cards */
+        .category-card {
+            background-color: #ffffff;
+            border-radius: 12px;
+            padding: 32px 28px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+            border: 1px solid #e2e8f0;
+            border-bottom: 4px solid #f5b915;
+            height: 100%;
+        }
+
+        .mode-badge {
+            background-color: #e0e7ff;
+            color: #1b369c;
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 12px;
+            border-radius: 20px;
+        }
+
+        .online-badge {
+            background-color: #dcfce7;
+            color: #166534;
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 12px;
+            border-radius: 20px;
+        }
+
+        .info-divider {
+            border-color: #e2e8f0;
+            margin: 18px 0;
+        }
+
+        .highlight-list {
+            padding-left: 18px;
+            margin-bottom: 0;
+            color: #475569;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Navbar -->
+    <header class="top-bar d-flex justify-content-between align-items-center px-4 py-3">
+        <div class="header d-flex align-items-center gap-3">
+            <img src="logo.jpg" alt="Sunbeam Infotech Logo" class="site-logo">
+            <div>
+                <h3 class="mb-0">Sunbeam Infotech</h3>
+                <h6 class="mb-0">Empowering Careers Through Technology</h6> 
+            </div>
+        </div>
+
+        <div class="navigation d-flex gap-4">
+            <a href="college-webpage.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="course.html">Courses</a>
+            <a href="college-webpage.html#admission">Admission</a>
+            <a href="college-webpage.html#contact">Contact</a>
+        </div>
+    </header>
+
+    <!-- Page Header Banner -->
+    <section class="course-hero">
+        <div class="container">
+            <p class="small fw-bold text-uppercase mb-2" style="color: #f5b915;">Programs Offered</p>
+            <h1 class="fw-bold mb-2">Our Course Categories</h1>
+            <p class="mb-0 opacity-75">Structured training pathways designed for students, graduates, and working professionals.</p>
+        </div>
+    </section>
+
+    <!-- Three Course Type Cards Section -->
+    <section class="courses-section py-5">
+        <div class="container" style="max-width: 1140px;">
+            
+            <div class="section-title-wrapper mb-4">
+                <span class="section-accent-bar"></span>
+                <h3 class="fw-bold mb-0" style="color: #16293a;">Types of Courses</h3>
+            </div>
+
+            <div class="row g-4">
+                
+                <!-- Card 1: PGCP Courses -->
+                <div class="col-12 md:col-4">
+                    <div class="category-card">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="fs-2xl">💻</span>
+                            <span class="mode-badge">Full-Time • Offline</span>
+                        </div>
+                        <h4 class="fw-bold mb-2" style="color: #16293a;">PGCP Courses</h4>
+                        <p class="text-muted small mb-0">
+                            Post Graduate Certificate Programs designed to build advanced technical skills and prepare graduates for software industry careers.
+                        </p>
+
+                        <hr class="info-divider">
+
+                        <p class="small mb-2"><strong>Duration:</strong> 6 Months</p>
+                        <p class="small mb-2"><strong>For:</strong> Engineering, MCA & Science Graduates</p>
+                        <ul class="highlight-list mt-2">
+                            <li>Intensive classroom & lab training</li>
+                            <li>Industry-aligned curriculum</li>
+                            <li>Campus placement assistance</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 2: Modular Courses (Online) -->
+                <div class="col-12 md:col-4">
+                    <div class="category-card">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="fs-2xl">📚</span>
+                            <span class="online-badge">Online • Live</span>
+                        </div>
+                        <h4 class="fw-bold mb-2" style="color: #16293a;">Modular Courses</h4>
+                        <p class="text-muted small mb-0">
+                            Short-term, focused online training programs aimed at mastering specific programming languages, tools, and technologies.
+                        </p>
+
+                        <hr class="info-divider">
+
+                        <p class="small mb-2"><strong>Duration:</strong> 4 to 8 Weeks</p>
+                        <p class="small mb-2"><strong>For:</strong> College Students & Working Professionals</p>
+                        <ul class="highlight-list mt-2">
+                            <li>Live interactive online sessions</li>
+                            <li>Flexible evening & weekend batches</li>
+                            <li>Practical coding assignments</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 3: Internship Programs -->
+                <div class="col-12 md:col-4">
+                    <div class="category-card">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="fs-2xl">🎓</span>
+                            <span class="mode-badge">Project-Based</span>
+                        </div>
+                        <h4 class="fw-bold mb-2" style="color: #16293a;">Internship</h4>
+                        <p class="text-muted small mb-0">
+                            Hands-on industrial training programs where students gain real-world software development experience under mentor guidance.
+                        </p>
+
+                        <hr class="info-divider">
+
+                        <p class="small mb-2"><strong>Duration:</strong> 1 to 3 Months</p>
+                        <p class="small mb-2"><strong>For:</strong> Diploma & Degree Students</p>
+                        <ul class="highlight-list mt-2">
+                            <li>Real-world project development</li>
+                            <li>Code reviews & mentor support</li>
+                            <li>Internship completion certificate</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Dark Navy Footer -->
+    <footer id="contact" class="site-footer text-center py-5">
+        <div class="container" style="background: transparent !important;">
+            <h5 class="fw-bold mb-2">Sunbeam Infotech</h5>
+            <p class="small mb-1">Address: Pune, Maharashtra, India</p>
+            <p class="small mb-1">Email: info@sunbeaminfo.in</p>
+            <p class="small mb-4">Phone: +91 20 2440 3095</p>
+            <p class="small mb-0 opacity-75">© 2026 Sunbeam Infotech. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

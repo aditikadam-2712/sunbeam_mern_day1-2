@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   
+        <header class="top-bar d-flex justify-content-between align-items-center px-4 py-3">
+    
+    <!-- 1. Add d-flex, align-items-center, and gap-3 here -->
+    <div class="header d-flex align-items-center gap-3">
+        <img src="logo.jpg" alt="Sunbeam Infotech Logo" class="site-logo">
+        
+        <!-- 2. Wrap both headings inside one <div> so they stay stacked together -->
+        <div>
+            <h3 class="mb-0">Sunbeam Infotech</h3>
+            <h6 class="mb-0">Empowering Careers Through Technology</h6> 
+        </div>
+    </div>
+
+    <div class="navigation d-flex gap-4">
+        <a href="college-webpage.html">Home</a>
+        <a href = "about.html">About Us</a>
+        <a href="course.html">Courses</a>
+        <a href="college-webpage.html#admission">Admission</a>
+        <a href="college-webpage.html#contact">Contact</a>
+    </div>
+
+</header>
+
+        <div class = "box">
+
+            <h3>Welcome to Sunbeam Infotech</h2>
+            <p>
+                Build your future with quality education,expert faculty,industry-oriented tranning
+                <br>and excellent career opportunities
+            </p>
+            <button class="rounded-3">Apply for Admission</button>
+        </div>
+   
+<section class="section-gray py-5">
+    <div class="container text-center">
+        
+       
+        <h3 class="fw-bold">Our Courses</h3>
+        <p class="text-muted">Explore our popular undergraduate programs.</p>
+        <div class="d-flex gap-4 mt-3 mb-5">
+            <div class="fs-3xl bg-white p-4 rounded-3 shadow-sm text-center w-100">💻</div>
+            <div class="fs-3xl bg-white p-4 rounded-3 shadow-sm text-center w-100">📊</div>
+            <div class="fs-3xl bg-white p-4 rounded-3 shadow-sm text-center w-100">🔬</div>
+        </div>
+    
+
+
+        <h3 class="fw-bold">Our Courses</h3>
+        <p class="text-muted">Explore our professional training programs and career-oriented Courses</p>
+
+        <div class="d-flex gap-4 mt-3">
+            <div class="bg-white p-4 rounded-3 shadow-sm text-center w-100">
+                <div class="fs-3xl mb-3">💻</div>
+                <h5>CDAC Courses</h5>
+                <p>Professional postgraduate diploma programs designed to develop advanced IT skills and prepare students for careers in the software industry.</p>
+            </div>
+
+            <div class="bg-white p-4 rounded-3 shadow-sm text-center w-100">
+                <div class="fs-3xl mb-3">🎓</div>
+                <h5>Internship Courses</h5>
+                <p>Gain practical industry experience through hands-on projects, technical training and real-world application development.</p>
+            </div>
+
+            <div class="bg-white p-4 rounded-3 shadow-sm text-center w-100">
+                <div class="fs-3xl mb-3">📚</div>
+                <h5>Modular Courses</h5>
+                <p>Learn specific technologies and programming skills through short-term, focused training programs designed for professional development.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Admission Enquiry Section -->
+<section id = "admission" class="enquiry-section py-5">
+    <div class="container">
+        
+        <!-- Centered Heading Outside the Card -->
+        <div class="text-center mb-4">
+            <h2 class="fw-bold enquiry-title">Admission Enquiry</h2>
+            <p class="text-muted">Fill out the form below to enquire about admissions.</p>
+        </div>
+
+        <!-- Centered White Form Card -->
+        <div class="enquiry-card mx-auto bg-white p-4 p-md-5 rounded-4 shadow-sm">
+            <form>
+                <!-- Full Name -->
+                <div class="mb-3">
+                    <label class="form-label fw-bold small">Full Name</label>
+                    <input type="text" class="form-control" placeholder="Enter your full name" required>
+                </div>
+
+                <!-- Email Address -->
+                <div class="mb-3">
+                    <label class="form-label fw-bold small">Email Address</label>
+                    <input type="email" class="form-control" placeholder="Enter your email" required>
+                </div>
+
+                <!-- Phone Number -->
+                <div class="mb-3">
+                    <label class="form-label fw-bold small">Phone Number</label>
+                    <input type="tel" class="form-control" placeholder="Enter your phone number" required>
+                </div>
+
+                <!-- Select Course Dropdown -->
+                <div class="mb-3">
+                    <label class="form-label fw-bold small">Select Course</label>
+                    <select class="form-control" required>
+                        <option value="">-- Select a Course --</option>
+                        <option value="cdac">CDAC Courses</option>
+                        <option value="internship">Internship Courses</option>
+                        <option value="modular">Modular Courses</option>
+                    </select>
+                </div>
+
+                <!-- Address Textarea -->
+                <div class="mb-4">
+                    <label class="form-label fw-bold small">Address</label>
+                    <textarea class="form-control" rows="3" placeholder="Enter your address"></textarea>
+                </div>
+
+                <!-- Dark Navy Submit Button -->
+                <button type="submit" class="btn-enquiry w-100">Submit Enquiry</button>
+            </form>
+        </div>
+
+    </div>
+</section>
+
+<footer class = "text-center mb-4" id ="contact">
+    <h3>Sunbeam Infotech</h3>
+    <p> Address : Pune ,Maharashtra, India </p>
+    <p> Email : info@Sunbeaminfo.in </p>
+    <p> Contact : +91 20 2440 3095</p>
+    <hr class="footer-divider my-3">
+    <div class="copyright">
+        <p>
+
+            © 2026 Sunbeam Infotech. All Rights Reserved.
+        </p>
+    </div>
+</footer>
+
+
+  
+</div>
+</body>
+</html>
